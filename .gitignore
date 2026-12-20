@@ -1,0 +1,12 @@
+/target
+/backup
+/tmp
+/tmp_*
+/__pycache__
+*.pyc
+*.part
+/probe_*.py
+/sync_realm_packs.py
+auth.json
+device.json
+.DS_Store
